@@ -13,6 +13,7 @@ The tools for the **RAIL-BENCH Odometry** challenge can be found here: [RAIL-BEN
 
 ## Updates
 
+- **18.12.2026** — Our paper "Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH): A Benchmark Suite for Perception in the Railway Domain" has been accepted at the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027). The preprint is already available on [arXiv](https://arxiv.org/abs/2604.22507).
 - **16.09.2026** — The LineAP and ChamferAP metrics received an update to speed up computation time, plus a new feature to define the distance threshold relative to the track width. 
 
 -----
@@ -280,7 +281,7 @@ If you use this software, please cite our work:
 ```bibtex
 @misc{bätz2026railwayartificialintelligencelearning,
       title={Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH): A Benchmark Suite for Perception in the Railway Domain}, 
-      author={Annika Bätz and Pavel Klasek and Seo-Young Ham and Philipp Neumaier and Martin Köppel and Martin Lauer},
+      author={Annika Bätz and Pavel Klasek and Seo-Young Ham and Martin Lauer},
       year={2026},
       eprint={2604.22507},
       archivePrefix={arXiv},
